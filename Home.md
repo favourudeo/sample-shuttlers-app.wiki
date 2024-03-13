@@ -5,6 +5,7 @@ Table of Contents
 # User Guide on How to Use the Shuttlers App
 Transportation service in Lagos
 
+![Shuttlers](https://github.com/favourudeo/sample-shuttlers-app/blob/main/shuttlers.jfif)
 ## Prerequsite
 This document assumes you have downloaded the Shutllers app
 # How to Sign Up for the Shuttlers App
